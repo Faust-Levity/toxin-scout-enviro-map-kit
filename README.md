@@ -2,6 +2,8 @@
 
 A small, static JavaScript map component for showing public environmental record points with source attribution.
 
+Built for [Toxin Scout](https://toxinscout.com/), a public environmental-record search tool for city-level research.
+
 This repository is intentionally limited. It is not the production Toxin Scout application, does not call private APIs, and does not contain user searches, credentials, rankings, or proprietary scoring logic.
 
 ## What It Does
@@ -70,4 +72,3 @@ This kit is not a safety, health, or contamination determination tool. It only d
 ## License
 
 Code is MIT licensed. Demo data is CC0 unless a downstream user replaces it with data that has different source terms.
-
