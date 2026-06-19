@@ -45,7 +45,21 @@ export function createEnviroMap(options) {
       maxWidth: 320,
     });
     marker.addTo(markerGroup);
-  }
+
+    const element = marker.getElement();
+    if (element) {
+      element.setAttribute("tabindex", "0");
+      element.setAttribute("role", "button");
+      element.setAttribute("aria-label", `Environmental record: ${record.name} from ${record.source}`);
+
+      element.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          marker.openPopup();
+        };
+      });
+    };
+  };
 
   if (records.length > 1) {
     map.fitBounds(markerGroup.getBounds().pad(0.2));
@@ -127,4 +141,3 @@ function escapeAttribute(value) {
   if (!/^https?:\/\//i.test(url)) return "#";
   return escapeHtml(url);
 }
-

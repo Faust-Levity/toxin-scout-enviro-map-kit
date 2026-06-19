@@ -63,6 +63,10 @@ See [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md).
 
 See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md).
 
+## Keyboard Accessibility
+- Map markers can now be focused using the **Tab** key.
+- Pressing **Enter** or **Space** while a marker is focused will open its details popup.
+
 ## What This Is Not
 
 This kit is not a safety, health, or contamination determination tool. It only displays supplied public-record-style data. Users should verify records with the original government sources.
