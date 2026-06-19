@@ -1,0 +1,24 @@
+{
+  "name": "toxin-scout-enviro-map-kit",
+  "version": "0.1.0",
+  "description": "Static Leaflet map component for public environmental record points.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "keywords": [
+    "environment",
+    "geospatial",
+    "leaflet",
+    "public-data",
+    "civic-tech"
+  ],
+  "homepage": "https://mattd3080.github.io/toxin-scout-enviro-map-kit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mattd3080/toxin-scout-enviro-map-kit.git"
+  },
+  "scripts": {
+    "check": "node --check src/enviro-map-kit.js"
+  }
+}
+

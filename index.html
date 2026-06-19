@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Toxin Scout Enviro Map Kit</title>
+    <meta
+      name="description"
+      content="A small open-source Leaflet component for displaying public environmental records with source attribution."
+    />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Open-source public data component</p>
+        <h1>Toxin Scout Enviro Map Kit</h1>
+        <p>
+          A static map component for displaying public environmental records with source
+          attribution. This demo uses local JSON only and does not collect user data.
+        </p>
+        <p>
+          Main site:
+          <a href="https://toxinscout.com/" rel="noopener noreferrer">toxinscout.com</a>
+        </p>
+      </section>
+
+      <section aria-labelledby="map-heading">
+        <div class="section-heading">
+          <h2 id="map-heading">Demo Map</h2>
+          <p>Sample records are intentionally small and meant to demonstrate the schema.</p>
+        </div>
+        <div id="map" aria-label="Environmental records map"></div>
+      </section>
+
+      <section aria-labelledby="limits-heading" class="notes">
+        <h2 id="limits-heading">Important limits</h2>
+        <p>
+          This kit only displays records supplied to it. It does not determine whether a
+          place is safe, unsafe, contaminated, or healthy. Always verify records with the
+          linked government source.
+        </p>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module">
+      import { createEnviroMap } from "./src/enviro-map-kit.js";
+
+      const response = await fetch("./sample-data.json");
+      const records = await response.json();
+      createEnviroMap({
+        container: document.getElementById("map"),
+        records,
+      });
+    </script>
+  </body>
+</html>
+

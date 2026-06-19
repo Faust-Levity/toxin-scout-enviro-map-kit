@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sample-epa-echo-houston-1",
+    "name": "Example EPA facility record",
+    "source": "EPA ECHO",
+    "category": "facility",
+    "latitude": 29.7604,
+    "longitude": -95.3698,
+    "summary": "Illustrative point showing how a public EPA facility record can be displayed with source attribution.",
+    "sourceUrl": "https://echo.epa.gov/",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "sample-tri-houston-1",
+    "name": "Example TRI release record",
+    "source": "EPA Toxics Release Inventory",
+    "category": "air",
+    "latitude": 29.7355,
+    "longitude": -95.3002,
+    "summary": "Illustrative point for a public TRI-style release record. Replace this with verified source data before reuse.",
+    "sourceUrl": "https://www.epa.gov/toxics-release-inventory-tri-program",
+    "updatedAt": "2026-06-17"
+  },
+  {
+    "id": "sample-cleanup-houston-1",
+    "name": "Example cleanup-site record",
+    "source": "EPA cleanup data",
+    "category": "cleanup",
+    "latitude": 29.805,
+    "longitude": -95.421,
+    "summary": "Illustrative point for a cleanup or remediation public record. This demo is not a risk assessment.",
+    "sourceUrl": "https://www.epa.gov/cleanups",
+    "updatedAt": "2026-06-17"
+  }
+]
+
