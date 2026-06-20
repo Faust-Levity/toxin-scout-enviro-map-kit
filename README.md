@@ -16,9 +16,17 @@ This repository is intentionally limited. It is not the production Toxin Scout a
 
 ## Demo
 
-Open `index.html` locally or use the GitHub Pages demo after Pages is enabled:
+Use any static file server or the GitHub Pages demo:
 
 `https://mattd3080.github.io/toxin-scout-enviro-map-kit/`
+
+For example:
+
+```bash
+python3 -m http.server 8080
+```
+
+Then open `http://localhost:8080/`.
 
 ## Install
 
