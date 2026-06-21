@@ -4,8 +4,14 @@
     Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
   line-height: 1.5;
-  color: #111827;
-  background: #f8fafc;
+  --color-text: #111827;
+  --color-background: #f8fafc;
+  --color-link: #065f46;
+  --color-accent: #047857;
+  --color-border: #111827;
+  --color-map-background: #e5e7eb;
+  color: var(--color-text);
+  background: var(--color-background);
 }
 
 * {
@@ -23,7 +29,7 @@ main {
 }
 
 a {
-  color: #065f46;
+  color: var(--color-link);
 }
 
 .hero {
@@ -32,7 +38,7 @@ a {
 
 .eyebrow {
   margin: 0 0 12px;
-  color: #047857;
+  color: var(--color-accent);
   font-size: 0.85rem;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -69,14 +75,14 @@ h1 {
 #map {
   width: 100%;
   min-height: 560px;
-  border: 2px solid #111827;
-  background: #e5e7eb;
+  border: 2px solid var(--color-border);
+  background: var(--color-map-background);
 }
 
 .notes {
   margin-top: 24px;
   padding-top: 20px;
-  border-top: 2px solid #111827;
+  border-top: 2px solid var(--color-border);
 }
 
 .enviro-map-popup h2 {
@@ -99,3 +105,14 @@ h1 {
   }
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-text: #e5e7eb;
+    --color-background: #0f172a;
+    --color-link: #10b981;
+    --color-accent: #34d399;
+    --color-border: #e5e7eb;
+    --color-map-background: #1e293b;
+  }
+}
