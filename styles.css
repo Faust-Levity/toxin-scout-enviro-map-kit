@@ -10,6 +10,7 @@
   --color-accent: #047857;
   --color-border: #111827;
   --color-map-background: #e5e7eb;
+  
   color: var(--color-text);
   background: var(--color-background);
 }
